@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Stock Photo Authenticity"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "A quick pre-purchase check for AI-generated or recycled stock images."

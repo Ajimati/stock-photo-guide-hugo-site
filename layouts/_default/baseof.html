@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="{{ site.LanguageCode }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ site.Params.description }}">
+  <style>body{font:16px/1.6 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}</style>
+</head>
+<body>
+  <nav><a href="{{ "/" | relURL }}">Home</a> · <a href="{{ "guide/" | relURL }}">Guide</a></nav>
+  {{ block "main" . }}{{ end }}
+</body>
+</html>
